@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/CMakeFiles/bootloader
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/CMakeFiles/bootloader.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/CMakeFiles/bootloader-complete.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Project/DIY/Myself/esp32_idf/keyboard_wire_to_wireless_converter/keyboard_wire_to_wireless_converter/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
